@@ -11,7 +11,7 @@ A robust, production-grade Notification Service backend API built with Node.js, 
 - **Automated Testing:** Backed by comprehensive Jest unit and integration tests with >80% coverage.
 
 ## Prerequisites
-- Node.js v18+
+- Node.js v22+ (required for global crypto API used by MongoDB)
 - Docker and Docker Compose (for containerized deployment)
 - Local MongoDB instance (if running outside of Docker)
 
@@ -54,6 +54,8 @@ npm start
 
 ## Available Scripts
 
+- `npm start`: Starts the compiled application (`dist/server.js`).
+- `npm run dev`: Starts the application in development mode with hot-reloading using `ts-node-dev`.
 - `npm run build`: Compiles the TypeScript source into the `dist/` folder.
 - `npm run test`: Runs the Jest test suite.
 - `npm run test:coverage`: Runs the Jest test suite and generates a coverage report.
